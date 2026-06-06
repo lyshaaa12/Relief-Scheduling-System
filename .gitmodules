@@ -1,0 +1,3 @@
+[submodule "relief_scheduling_system"]
+    path = relief_scheduling_system
+    url = https://github.com/yshaaa12/Relief-Scheduling-System.git
