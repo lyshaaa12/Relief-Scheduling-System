@@ -1,0 +1,5 @@
+<FilesMatch "^(app_config|mail_config)\.php$|^\.env$">
+    Require all denied
+</FilesMatch>
+
+RedirectMatch 403 ^.*/__pycache__/.*$
